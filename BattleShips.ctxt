@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=BattleShips
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ BattleShips\ here.\r\n\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=
+comment1.target=BattleShips()
+comment2.params=
+comment2.target=void\ startgame()
+comment3.params=
+comment3.target=void\ printPlayer1Grid()
+comment4.params=
+comment4.target=void\ printPlayer2Grid()
+comment5.params=
+comment5.target=void\ currentBoardsState()
+comment6.params=currentPlayer\ GRIDX\ GRIDY
+comment6.target=void\ updateGrid(int,\ int,\ int)
+numComments=7
